@@ -1,28 +1,39 @@
 <h3 align="center">Martin Svoboda</h3>
-<p align="center"><em>Military jet pilot&nbsp;→&nbsp;self-healer&nbsp;→&nbsp;Bitcoiner&nbsp;→&nbsp;I build real software with Claude Code</em></p>
-<p align="center">
-  <a href="https://svobodamartin.dev"><b>🌍&nbsp;&nbsp;svobodamartin.dev</b></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://ko-fi.com/martin8o"><b>☕&nbsp;&nbsp;Ko-fi</b></a>
-</p>
+<p align="center"><em>Ex-military jet pilot&nbsp;·&nbsp;now I build software with Claude Code</em></p>
 
 <p align="center">
   <a href="https://svobodamartin.dev"><img src="assets/hero/sky.webp" alt="svobodamartin.dev — 3D jets dogfighting above the clouds, one chapter of a life you scroll through" width="100%"></a>
 </p>
 
-<p align="justify">
-Czech, born 1980. I spent my flying career — about <b>1,700 hours</b> — in the Czech Air Force: trained and flew the <b>L-39</b>, then the <b>L-159</b>, served a tour in <b>Afghanistan</b>, performed as a <b>two-ship airshow display pilot</b> across Europe, and finished as an <b>L-159 test / acceptance pilot</b> and flight-safety inspector. Along the way I <b>healed myself from ulcerative colitis</b> (and wrote <a href="https://mojecestakezdravi.cz">the site</a> about how), fell down the <b>Bitcoin</b> rabbit hole and never climbed back out (home full node&nbsp;+&nbsp;Lightning), and in <b>2026 discovered Claude Code</b> — five real apps in the first month, and <b>nearly twenty projects</b> by the end of the year: AI tools, websites, apps and three novels.
+<p align="center">
+  <b>I turn ideas into working software.</b><br>
+  Nearly twenty projects shipped in 2026 — the next one could be yours.
 </p>
 
-> *Don't trust; verify.*
+<p align="center">
+  <a href="#-ai-tools"><img src="https://img.shields.io/badge/AI_tools-3-7c3aed?style=for-the-badge" alt="AI tools: 3"></a>
+  <a href="#-websites"><img src="https://img.shields.io/badge/Websites-5-0969da?style=for-the-badge" alt="Websites: 5"></a>
+  <a href="#-apps-and-tools"><img src="https://img.shields.io/badge/Apps_and_tools-8-1a7f37?style=for-the-badge" alt="Apps and tools: 8"></a>
+  <a href="#-three-novels-one-collection"><img src="https://img.shields.io/badge/Novels-3-bf3989?style=for-the-badge" alt="Novels: 3"></a>
+</p>
+
+<p align="center">
+  <a href="https://svobodamartin.dev"><b>✈️&nbsp;&nbsp;Fly through my story and start a project → svobodamartin.dev</b></a>
+</p>
 
 <br>
 
-## 🤖 &nbsp;AI &amp; machine learning
+## 🤖 AI tools
 
 **[RL Lab](https://github.com/Martin8O/RL-Lab)** — train, watch &amp; play against reinforcement-learning agents across 100+ environments; 9 algorithms plus a research-grade Data Lab. Free and open source. &nbsp;·&nbsp; `Python · PyTorch · React` &nbsp;·&nbsp; [showcase ↗](https://martin8o.github.io/rl-lab-showcase/)
 
 <a href="https://github.com/Martin8O/RL-Lab"><img src="assets/rl/hero.svg" alt="RL Lab — train, watch & play reinforcement-learning agents" width="100%"></a>
+
+<br>
+
+<details>
+<summary>&nbsp;<img src="https://img.shields.io/badge/%E2%96%B6%20Click%20to%20watch-9%20trained%20agents%20play-e8590c?style=for-the-badge" alt="Click to watch 9 trained agents play" height="32">&nbsp; <sub>Breakout · Doom · Checkers · a walking humanoid · and more</sub></summary>
+<br>
 
 <table>
   <tr>
@@ -42,6 +53,11 @@ Czech, born 1980. I spent my flying career — about <b>1,700 hours</b> — in t
   </tr>
 </table>
 
+</details>
+
+<br>
+<br>
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -59,7 +75,7 @@ Czech, born 1980. I spent my flying career — about <b>1,700 hours</b> — in t
 
 <br>
 
-## 🌐 &nbsp;Websites
+## 🌐 Websites
 
 <table>
   <tr>
@@ -92,48 +108,48 @@ Czech, born 1980. I spent my flying career — about <b>1,700 hours</b> — in t
 
 <br>
 
-## 🧰 &nbsp;Apps &amp; tools
+## 🧰 Apps and tools
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://registrace.online"><img src="assets/apps/registrace.jpg" width="100%" alt="Registrace — the registration form with live pricing"></a>
+      <a href="https://registrace.online"><img src="assets/apps/registrace.webp" width="100%" alt="Registrace — the registration form with live pricing"></a>
       <br><b><a href="https://registrace.online">Registrace</a></b> — bilingual event registration for 25 Buddhist centres: server-side pricing, emailed confirmations, role-scoped admin. &nbsp;<a href="https://github.com/Martin8O/Registrace">source ↗</a>
       <br><sub><code>Next.js · Prisma · Supabase</code></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://www.one-tenovice.cz"><img src="assets/tenovice.png" width="100%" alt="Těnovice — fundraising for a Buddhist retreat centre"></a>
+      <a href="https://www.one-tenovice.cz"><img src="assets/apps/tenovice.webp" width="100%" alt="Těnovice — fundraising for a Buddhist retreat centre"></a>
       <br><b><a href="https://www.one-tenovice.cz">Těnovice</a></b> — a fundraising app for a Buddhist retreat centre with a live pledge calculator; built with <a href="https://github.com/AnnaRozumova">Anna Rozumová</a>. &nbsp;<a href="https://github.com/AnnaRozumova/Tenovice_fund_page">source ↗</a>
       <br><sub><code>AWS CDK · Cognito · DynamoDB</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kolin-bourky.vercel.app"><img src="assets/apps/bourky.jpg" width="100%" alt="Storm Watch Kolín — the verdict and both dials"></a>
+      <a href="https://kolin-bourky.vercel.app"><img src="assets/apps/bourky.webp" width="100%" alt="Storm Watch Kolín — the verdict and both dials"></a>
       <br><b><a href="https://kolin-bourky.vercel.app">Storm Watch Kolín</a></b> — thunderstorm and flash-flood warnings for one Czech town, up to three hours ahead, on the web and through a Telegram bot. &nbsp;<a href="https://github.com/Martin8O/Bourky">source ↗</a>
       <br><sub><code>Supabase · Deno · Telegram Bot API</code></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Martin8O/BrainQuest"><img src="assets/apps/brainquest.jpg" width="100%" alt="BrainQuest — the skill tree of concepts"></a>
+      <a href="https://github.com/Martin8O/BrainQuest"><img src="assets/apps/brainquest.webp" width="100%" alt="BrainQuest — the skill tree of concepts"></a>
       <br><b><a href="https://github.com/Martin8O/BrainQuest">BrainQuest</a></b> — turns an Obsidian vault into a learning game: spaced repetition, a skill tree of concepts and an AI tutor.
       <br><sub><code>Next.js · Capacitor · FSRS</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kiteseason.vercel.app"><img src="assets/apps/kiteseason.jpg" width="100%" alt="Kite Season — three phone screens: now, hours, week"></a>
+      <a href="https://kiteseason.vercel.app"><img src="assets/apps/kiteseason.webp" width="100%" alt="Kite Season — three phone screens: now, hours, week"></a>
       <br><b><a href="https://kiteseason.vercel.app">Kite Season</a></b> — should I go kiting today, and on which kite? Six weather models averaged into one sentence for a lagoon in Sicily. &nbsp;<a href="https://github.com/Martin8O/kiteseason">source ↗</a>
       <br><sub><code>HTML · Vanilla JS · Open-Meteo</code></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Martin8O/ED-Multitool"><img src="assets/apps/edmultitool.jpg" width="100%" alt="ED Multitool — Elite Dangerous plugin"></a>
+      <a href="https://github.com/Martin8O/ED-Multitool"><img src="assets/apps/edmultitool.webp" width="100%" alt="ED Multitool — Elite Dangerous plugin"></a>
       <br><b><a href="https://github.com/Martin8O/ED-Multitool">ED Multitool</a></b> — a Swiss Army knife for Elite Dangerous: routes, trade, services, gear, politics, stats, earnings and missions.
       <br><sub><code>Python · EDMC plugin</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Martin8O/ClearFeed"><img src="assets/apps/clearfeed.jpg" width="100%" alt="ClearFeed — mute the topics you'd rather not see"></a>
+      <a href="https://github.com/Martin8O/ClearFeed"><img src="assets/apps/clearfeed.webp" width="100%" alt="ClearFeed — mute the topics you'd rather not see"></a>
       <br><b><a href="https://github.com/Martin8O/ClearFeed">ClearFeed</a></b> — a Chrome extension that quietly mutes politics, gossip, spoilers, sports or crypto across news sites and feeds. 100% local.
       <br><sub><code>JavaScript · Chrome MV3</code></sub>
     </td>
@@ -147,7 +163,7 @@ Czech, born 1980. I spent my flying career — about <b>1,700 hours</b> — in t
 
 <br>
 
-## 📚 &nbsp;The novels — a three-book collection
+## 📚 Three novels, one collection
 
 Three finished novels, each written by an AI inside a system built first: a reference book of the world, a ledger pairing every planted hint with its payoff, and a quality gate no chapter could skip. Each repository ships the book *and* the machine that kept it honest.
 
@@ -165,7 +181,7 @@ Three finished novels, each written by an AI inside a system built first: a refe
 
 <br>
 
-## 🧪 &nbsp;Before Claude Code
+## 🧪 Before Claude Code
 
 **First websites:** [My Healing Journey](https://mojecestakezdravi.cz) (2015) &nbsp;·&nbsp; [RR Centrum Polabí](https://web.archive.org/web/20260411212207/https://rrcentrumpolabi.cz/) (2022, archived) &nbsp;·&nbsp; the article [Discover Bitcoin](https://medium.com/@shadovv_50954/discover-bitcoin-the-r-evolution-in-the-world-of-money-9de1272b9b13)
 
@@ -173,6 +189,6 @@ Three finished novels, each written by an AI inside a system built first: a refe
 
 <br>
 
-## ✉️ &nbsp;Reach me
+## ✉️ Reach me
 
 The whole story is scrollable at **[svobodamartin.dev](https://svobodamartin.dev)** — and email is one click from there. If something here saves you time, you can [buy me a coffee on Ko-fi](https://ko-fi.com/martin8o).
