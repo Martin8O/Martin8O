@@ -32,7 +32,7 @@
 <br>
 
 <details>
-<summary>&nbsp;<img src="https://img.shields.io/badge/%E2%96%B6%20Click%20to%20watch-9%20trained%20agents%20play-e8590c?style=for-the-badge" alt="Click to watch 9 trained agents play" height="32">&nbsp; <sub>Breakout · Doom · Checkers · a walking humanoid · and more</sub></summary>
+<summary><h2>🎮 Click to watch 9 trained agents play&nbsp; ▾</h2></summary>
 <br>
 
 <table>
