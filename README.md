@@ -2,7 +2,7 @@
 <p align="center"><em>Ex-military jet pilot&nbsp;·&nbsp;now I build software with Claude Code</em></p>
 
 <p align="center">
-  <a href="https://svobodamartin.dev"><img src="assets/hero/sky.webp" alt="svobodamartin.dev — 3D jets dogfighting above the clouds, one chapter of a life you scroll through" width="100%"></a>
+  <a href="https://svobodamartin.dev"><picture><source srcset="https://raw.githubusercontent.com/Martin8O/Martin8O/main/assets/hero/demo.avif" type="image/avif"><img src="assets/hero/sky.webp" alt="svobodamartin.dev — a flight through the site: jets above the clouds, a helicopter over Bagram, an airshow, a night landing, Bitcoin and a city of projects at night" width="100%"></picture></a>
 </p>
 
 <p align="center">
