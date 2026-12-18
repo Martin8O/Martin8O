@@ -125,7 +125,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kolin-bourky.vercel.app"><img src="assets/apps/bourky.webp" width="100%" alt="Storm Watch Kolín — the verdict and both dials"></a>
+      <a href="https://kolin-bourky.vercel.app"><picture><source srcset="https://raw.githubusercontent.com/Martin8O/Martin8O/main/assets/apps/bourky.avif" type="image/avif"><img src="assets/apps/bourky.webp" width="100%" alt="Storm Watch Kolín — a staged squall line: the verdict, the forecast strip with lightning, both dials and the radar map as the storm reaches Kolín"></picture></a>
       <br><b><a href="https://kolin-bourky.vercel.app">Storm Watch Kolín</a></b> — thunderstorm and flash-flood warnings for one Czech town, up to three hours ahead, on the web and through a Telegram bot. &nbsp;<a href="https://github.com/Martin8O/Bourky">source ↗</a>
       <br><sub><code>Supabase · Deno · Telegram Bot API</code></sub>
     </td>
