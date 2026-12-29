@@ -149,9 +149,54 @@
 
 ## 🧪 Before Claude Code
 
-**First websites:** [My Healing Journey](https://mojecestakezdravi.cz) (2015) &nbsp;·&nbsp; [RR Centrum Polabí](https://web.archive.org/web/20260411212207/https://rrcentrumpolabi.cz/) (2022, archived) &nbsp;·&nbsp; the article [Discover Bitcoin](https://medium.com/@shadovv_50954/discover-bitcoin-the-r-evolution-in-the-world-of-money-9de1272b9b13)
+**First websites and writing**
 
-**First vibe-coding experiments (Lovable):** [Wealth-Deck](https://github.com/Martin8O/Wealth-Deck) &nbsp;·&nbsp; [Due-Deck](https://github.com/Martin8O/Due-Deck) &nbsp;·&nbsp; [Rand-Pulse](https://github.com/Martin8O/Rand-Pulse) &nbsp;·&nbsp; [strc-check](https://github.com/Martin8O/strc-check)
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://mojecestakezdravi.cz"><img src="assets/before/healing-journey.jpg" width="100%" alt="My Healing Journey"></a>
+      <br><b><a href="https://mojecestakezdravi.cz">My Healing Journey</a></b>
+      <br><sub>2015 · how I healed myself from ulcerative colitis; my first website.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://web.archive.org/web/20260411212207/https://rrcentrumpolabi.cz/"><img src="assets/before/rr-centrum.jpg" width="100%" alt="RR Centrum Polabí"></a>
+      <br><b><a href="https://web.archive.org/web/20260411212207/https://rrcentrumpolabi.cz/">RR Centrum Polabí</a></b>
+      <br><sub>2022 · a site for two physiotherapists, archived; RR Fyzio centrum replaced it.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://medium.com/@shadovv_50954/discover-bitcoin-the-r-evolution-in-the-world-of-money-9de1272b9b13"><img src="assets/before/discover-bitcoin.jpg" width="100%" alt="Discover Bitcoin"></a>
+      <br><b><a href="https://medium.com/@shadovv_50954/discover-bitcoin-the-r-evolution-in-the-world-of-money-9de1272b9b13">Discover Bitcoin</a></b>
+      <br><sub>an article: the (r)evolution in the world of money.</sub>
+    </td>
+  </tr>
+</table>
+
+**First vibe-coding experiments (Lovable)**
+
+<table>
+  <tr>
+    <td width="25%" valign="top">
+      <a href="https://wealthdeck.lovable.app"><img src="assets/before/wealth-deck.jpg" width="100%" alt="Wealth-Deck"></a>
+      <br><b><a href="https://wealthdeck.lovable.app">Wealth-Deck</a></b>
+      <br><sub>personal-finance calculators with instant charts. <a href="https://github.com/Martin8O/Wealth-Deck">source ↗</a></sub>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://duedeck.lovable.app"><img src="assets/before/due-deck.jpg" width="100%" alt="Due-Deck"></a>
+      <br><b><a href="https://duedeck.lovable.app">Due-Deck</a></b>
+      <br><sub>warranties, renewals and deadlines in one place. <a href="https://github.com/Martin8O/Due-Deck">source ↗</a></sub>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://randpulse.lovable.app"><img src="assets/before/rand-pulse.jpg" width="100%" alt="Rand-Pulse"></a>
+      <br><b><a href="https://randpulse.lovable.app">Rand-Pulse</a></b>
+      <br><sub>a random generator for quick decisions. <a href="https://github.com/Martin8O/Rand-Pulse">source ↗</a></sub>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://strc-check.lovable.app"><img src="assets/before/strc-monitor.jpg" width="100%" alt="STRC Risk Monitor"></a>
+      <br><b><a href="https://strc-check.lovable.app">STRC Risk Monitor</a></b>
+      <br><sub>an experimental risk dashboard for one stock. <a href="https://github.com/Martin8O/strc-check">source ↗</a></sub>
+    </td>
+  </tr>
+</table>
 
 <br>
 
