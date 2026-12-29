@@ -119,7 +119,7 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://eponk.svobodamartin.dev/"><img src="assets/apps/eponk.webp" width="100%" alt="ePonk — a whole job sped up: a room from a sketch, a kitchen in 3D, doors opening, every part, the cutting plan, the offer and a realistic picture"></a>
-      <br><b><a href="https://eponk.svobodamartin.dev/">ePonk</a></b> — a program for cabinet makers: one design drives the 3D view, the parts list, the cutting plan, the price and a realistic picture. The link opens it in the browser (in Czech), with a guided tour.
+      <br><b><a href="https://eponk.svobodamartin.dev/">ePonk</a></b> — a program for cabinet makers: one design drives the 3D view, the parts list, the cutting plan, the price and a realistic picture. The link opens a demo in the browser (in Czech).
       <br><sub><code>Electron · React · Three.js · SQLite</code></sub>
     </td>
   </tr>
