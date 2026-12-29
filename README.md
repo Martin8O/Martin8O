@@ -7,13 +7,13 @@
 
 <p align="center">
   <b>I turn ideas into working software.</b><br>
-  Nearly twenty projects shipped in 2026 — the next one could be yours.
+  More than twenty projects in 2026 — the next one could be yours.
 </p>
 
 <p align="center">
   <a href="#-ai-tools"><img src="https://img.shields.io/badge/AI_tools-3-7c3aed?style=for-the-badge" alt="AI tools: 3"></a>
   <a href="#-websites"><img src="https://img.shields.io/badge/Websites-5-0969da?style=for-the-badge" alt="Websites: 5"></a>
-  <a href="#-apps-and-tools"><img src="https://img.shields.io/badge/Apps_and_tools-8-1a7f37?style=for-the-badge" alt="Apps and tools: 8"></a>
+  <a href="#-apps-and-tools"><img src="https://img.shields.io/badge/Apps_and_tools-10-1a7f37?style=for-the-badge" alt="Apps and tools: 10"></a>
   <a href="#-three-novels-one-collection"><img src="https://img.shields.io/badge/Novels-3-bf3989?style=for-the-badge" alt="Novels: 3"></a>
 </p>
 
@@ -111,6 +111,18 @@
 ## 🧰 Apps and tools
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://games.svobodamartin.dev"><img src="assets/apps/games.webp" width="100%" alt="Game Islands — a rescue in space, a race through a city at night, toy trains, a marble run and a flight through a canyon"></a>
+      <br><b><a href="https://games.svobodamartin.dev">Game Islands</a></b> — 40+ games, 650+ levels, 10 languages. Eleven 3D islands in the clouds for kids and grown-ups, right in the browser. Free, no ads, no accounts.
+      <br><sub><code>Three.js · TypeScript · Cloudflare Workers</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://eponk.svobodamartin.dev/"><img src="assets/apps/eponk.webp" width="100%" alt="ePonk — a whole job sped up: a room from a sketch, a kitchen in 3D, doors opening, every part, the cutting plan, the offer and a realistic picture"></a>
+      <br><b><a href="https://eponk.svobodamartin.dev/">ePonk</a></b> — a program for cabinet makers: one design drives the 3D view, the parts list, the cutting plan, the price and a realistic picture. The link opens it in the browser (in Czech), with a guided tour.
+      <br><sub><code>Electron · React · Three.js · SQLite</code></sub>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://registrace.online"><img src="assets/apps/registrace.webp" width="100%" alt="Registrace — the registration form with live pricing"></a>
