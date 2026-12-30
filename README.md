@@ -61,13 +61,6 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
-      <a href="https://github.com/Martin8O/RL-Lab"><img src="assets/rl/agents.webp" width="100%" alt="RL Lab — nine trained agents play at once: Breakout, Doom, Car Racing, Checkers, Humanoid, Lunar Lander, Pong, Bipedal Walker and Pursuit"></a>
-      <br><img src="assets/tags/ai-tool.svg" height="20" align="absmiddle" alt="AI tool">&nbsp; <b><a href="https://github.com/Martin8O/RL-Lab">RL Lab</a></b> — train, watch &amp; play against reinforcement-learning agents across 100+ environments; 9 algorithms plus a research-grade Data Lab. Free and open source. &nbsp;<a href="https://martin8o.github.io/rl-lab-showcase/">showcase ↗</a>
-      <br><sub><code>Python</code> <code>PyTorch</code> <code>React</code></sub>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://alexstudy.online"><img src="assets/web/alexstudy.webp" width="100%" alt="AlexStudy — a language tutor's website"></a>
       <br><img src="assets/tags/website.svg" height="20" align="absmiddle" alt="Website">&nbsp; <b><a href="https://alexstudy.online">AlexStudy</a></b> — the new site of an English &amp; Russian tutor: three languages and a free adaptive English level test that runs in the browser.
@@ -77,6 +70,13 @@
       <a href="https://rrfyzio.cz"><img src="assets/web/rrfyzio.webp" width="100%" alt="RR Fyzio centrum — the drawing of the body answers “where does it hurt?”"></a>
       <br><img src="assets/tags/website.svg" height="20" align="absmiddle" alt="Website">&nbsp; <b><a href="https://rrfyzio.cz">RR Fyzio centrum</a></b> — a physiotherapy clinic in Kolín. A drawing of the body answers <em>“where does it hurt?”</em> with the therapies and the people for it. No cookies, no tracking.
       <br><sub><code>Astro</code> <code>TypeScript</code> <code>Cloudflare</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/Martin8O/RL-Lab"><img src="assets/rl/agents.webp" width="100%" alt="RL Lab — nine trained agents play at once: Breakout, Doom, Car Racing, Checkers, Humanoid, Lunar Lander, Pong, Bipedal Walker and Pursuit"></a>
+      <br><img src="assets/tags/ai-tool.svg" height="20" align="absmiddle" alt="AI tool">&nbsp; <b><a href="https://github.com/Martin8O/RL-Lab">RL Lab</a></b> — train, watch &amp; play against reinforcement-learning agents across 100+ environments; 9 algorithms plus a research-grade Data Lab. Free and open source. &nbsp;<a href="https://martin8o.github.io/rl-lab-showcase/">showcase ↗</a>
+      <br><sub><code>Python</code> <code>PyTorch</code> <code>React</code></sub>
     </td>
   </tr>
   <tr>
