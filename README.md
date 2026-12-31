@@ -54,8 +54,8 @@
 <table>
   <tr>
     <td width="100%" valign="top">
-      <a href="https://games.svobodamartin.dev"><img src="assets/apps/games.webp" width="100%" alt="Game Islands — a rescue in space, a race through a city at night, toy trains, a marble run, a flight through a canyon, logic puzzles and chess"></a>
-      <h3><a href="https://games.svobodamartin.dev">Game Islands</a> <img src="assets/tags/game.svg" height="23" align="right" alt="Game"><br clear="all"></h3>
+      <a href="https://islands.svobodamartin.dev"><img src="assets/apps/games.webp" width="100%" alt="Islands — a rescue in space, a race through a city at night, toy trains, a marble run, a flight through a canyon, logic puzzles and chess"></a>
+      <h3><a href="https://islands.svobodamartin.dev">Islands</a> <img src="assets/tags/game.svg" height="23" align="right" alt="Game"><br clear="all"></h3>
       <p>40+ games, 650+ levels, 10 languages. Eleven 3D islands in the clouds for kids and grown-ups, right in the browser. Free, no ads, no accounts.</p>
       <p><sub><code>Three.js</code> <code>TypeScript</code> <code>Cloudflare Workers</code></sub></p>
     </td>
