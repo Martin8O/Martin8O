@@ -125,18 +125,18 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <a href="https://github.com/Martin8O/claude-code-vitals-bar"><img src="https://raw.githubusercontent.com/Martin8O/claude-code-vitals-bar/main/docs/vitals-bar.gif" width="100%" alt="Vitals Bar — context, cache and limits above the Claude Code prompt"></a>
       <br><img src="assets/tags/add-on.svg" height="20" align="absmiddle" alt="Add-on">&nbsp; <b><a href="https://github.com/Martin8O/claude-code-vitals-bar">Vitals Bar</a></b> — a free, privacy-first bar above the Claude Code prompt: model, context, prompt cache, cost and plan limits at a glance.
       <br><sub><code>TypeScript</code> <code>Claude Code plugin</code></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Martin8O/BrainQuest"><img src="assets/apps/brainquest.webp" width="100%" alt="BrainQuest — the skill tree of concepts"></a>
       <br><img src="assets/tags/app.svg" height="20" align="absmiddle" alt="App">&nbsp; <b><a href="https://github.com/Martin8O/BrainQuest">BrainQuest</a></b> — turns an Obsidian vault into a learning game: spaced repetition, a skill tree of concepts and an AI tutor.
       <br><sub><code>Next.js</code> <code>Capacitor</code> <code>FSRS</code></sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Martin8O/ClearFeed"><img src="assets/apps/clearfeed.webp" width="100%" alt="ClearFeed — mute the topics you'd rather not see"></a>
       <br><img src="assets/tags/add-on.svg" height="20" align="absmiddle" alt="Add-on">&nbsp; <b><a href="https://github.com/Martin8O/ClearFeed">ClearFeed</a></b> — a Chrome extension that quietly mutes politics, gossip, spoilers, sports or crypto across news sites and feeds. 100% local.
